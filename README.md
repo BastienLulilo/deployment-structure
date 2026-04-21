@@ -3,7 +3,7 @@
 Ce projet montre comment gérer les déploiements GitHub via des scripts.
 
 ## Pré-requis
-Avoir le paquet JQ pour la question de json installé
+Avoir le paquet JQ pour la question de json installéd
 ```bash
 apt get install jq
 ```
